@@ -1,0 +1,2757 @@
+/* Pet Breeds Section */
+.pet-breeds-section {
+  width: 100%;
+  background: #FFFFFF;
+  padding: 80px 5%;
+  padding-top: 0;
+  padding-bottom: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.pet-breeds-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 0;
+}
+
+.pet-breeds-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  margin: 0 0 20px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+.pet-breeds-description {
+  font-size: 1rem;
+  color: #000000;
+  text-align: center;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 0 50px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.pet-breeds-cards {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  padding-top:50px;
+}
+
+.pet-breed-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.pet-breed-image-wrapper {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f0f0;
+  margin-bottom: -10px;
+  margin-top: 15px;
+  z-index: 2;
+  position: relative;
+}
+
+.pet-breed-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.pet-breed-button {
+  background-color: #FF8C42;
+  color: #FFFFFF;
+  border: none;
+  padding: 25px 45px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  transition: background-color 0.3s ease;
+  min-width: 180px;
+  width: 100%;
+  max-width: 200px;
+  margin-top: -8px;
+  position: relative;
+  z-index: 0;
+}
+
+.pet-breed-button:hover {
+  background-color: #e67a35;
+}
+
+.view-all-link {
+  color: #FF8C42;
+  text-decoration: underline;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.view-all-link:hover {
+  color: #e67a35;
+}
+
+/* Pet Genie Section */
+.pet-genie-section {
+  width: 100%;
+  background: #FFFFFF;
+  padding-top: 30px;
+  padding-bottom: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.pet-genie-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 0;
+}
+.cat-text {
+  display: block;
+  text-align: center;
+  margin-top: 2px;
+  margin-right:70px
+}
+
+.pet-genie-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  margin: 0 0 20px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.pet-genie-description {
+  font-size: 1rem;
+  color: #000000;
+  text-align: center;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 0 50px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.pet-genie-cards {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  padding-top: 50px;
+}
+
+.pet-genie-card {
+  background-color: #FFF8F0;
+  border: 1.5px solid #F5790C;
+  border-radius: 12px;
+  padding: 30px 25px;
+  min-width: 250px;
+  max-width: 280px;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pet-genie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.heart-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.pet-genie-card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 15px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.pet-genie-card-subtitle {
+  font-size: 0.95rem;
+  color: #000000;
+  margin: 0;
+  line-height: 1.5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.pet-genie-card-subtitle strong {
+  font-weight: 700;
+}
+
+/* Pet Products Section */
+.pet-products-section {
+  width: 100%;
+  background: #FFFFFF;
+  padding: 0;
+  padding-top: 30px;
+  padding-bottom: 40px;
+  margin-top: 0;
+}
+
+.pet-products-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 0;
+}
+
+.pet-products-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  margin: 0 0 20px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.pet-products-description {
+  font-size: 1rem;
+  color: #000000;
+  text-align: center;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 0 50px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.pet-products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 30px;
+  margin-bottom: 40px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.pet-product-banner {
+  border-radius: 12px;
+  padding: 30px 25px;
+  min-height: 200px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pet-food-banner {
+  background-color: #FFF9C4;
+  padding-bottom: 0;
+  padding: 50px 30px;
+  position: relative;
+  border-radius: 0 !important;
+  min-height: 250px !important;
+  height: 150px;
+  overflow: hidden;
+}
+
+.pet-food-image {
+  position: absolute;
+  left: 185px !important;
+  top: 0;
+  bottom: 0;
+  width: 190px;
+  height: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  object-position: left;
+  z-index: 1;
+  transform: translateX(0);
+}
+
+.pet-food-bottom-image {
+  position: absolute;
+  bottom: 0;
+  left: 40%;
+  transform: translateX(-50%);
+  width: auto;
+  height: 40px;
+  max-height: 50px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.pet-food-left-image {
+  position: absolute;
+  left: 0;
+  top: 70%;
+  transform: translateY(-50%);
+  width: auto;
+  height: 20px;
+  max-height: 60px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.pet-food-bottom-orange-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #F57B0F;
+  border-radius: 50%;
+  bottom: 50px;
+  left: 45%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+.pet-food-bottom-white-circle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+  bottom: 65px;
+  left: 40%;
+  transform: translateX(-50%) rotate(45deg);
+  z-index: 4;
+}
+
+.pet-food-ear-circle {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #FF8C00;
+  border-radius: 50%;
+  left: 150px;
+  top: 30%;
+  z-index: 3;
+  transform: translateY(-50%);
+}
+
+.pet-food-white-circle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+  left: 140px;
+  top: 25%;
+  z-index: 4;
+  transform: translateY(-50%);
+}
+
+.pet-toys-banner {
+  background-color: #A9AFBD;
+  padding-bottom: 0;
+  padding: 50px 30px;
+  position: relative;
+  border-radius: 0 !important;
+  min-height: 250px !important;
+  height: 150px;
+  overflow: hidden;
+}
+
+.pet-toys-banner .banner-content {
+  align-self: flex-start;
+  text-align: left;
+}
+
+.pet-toys-image {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 200px;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: right;
+  z-index: 1;
+}
+
+.pet-toys-pink-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #e6206f;
+  border-radius: 50%;
+  left: 40%;
+  top: 20%;
+  z-index: 3;
+  transform: translateY(-50%);
+}
+
+.pet-toys-white-circle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: #87CEEB;
+  border-radius: 50%;
+  left: 38%;
+  top: 15%;
+  z-index: 4;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.pet-toys-right-sky-circle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: #87CEEB;
+  border-radius: 50%;
+  right: 10%;
+  top: 12%;
+  z-index: 3;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.pet-toys-right-pink-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #e6206f;
+  border-radius: 50%;
+  right: 5%;
+  top: 8%;
+  bottom:10px;
+  z-index: 4;
+  transform: translateY(-50%);
+}
+
+.pet-toys-left-image {
+  position: absolute;
+  left: 0;
+  top: 70%;
+  transform: translateY(-50%);
+  width: auto;
+  height: 20px;
+  max-height: 60px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.pet-toys-middle-pink-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #e6206f;
+  border-radius: 50%;
+  
+  bottom: 20px;
+  left:50%;
+  z-index: 3;
+}
+
+.pet-toys-middle-sky-circle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: #87CEEB;
+  border-radius: 50%;
+  right: 70%;
+  left:47%;
+  bottom: 45px;
+  z-index: 4;
+  transform: rotate(45deg);
+}
+
+.pet-toys-bottom-image {
+  position: absolute;
+  bottom: 0;
+  left: 40%;
+  transform: translateX(-50%);
+  width: auto;
+  height: 40px;
+  max-height: 50px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.pet-treats-banner {
+  background-color: #FFE4E1;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-bottom: 0;
+  padding: 50px 30px;
+  position: relative;
+  border-radius: 0 !important;
+  min-height: 250px !important;
+  height: 150px;
+  overflow: hidden;
+}
+
+.pet-treats-banner .banner-content {
+  align-self: flex-start;
+  text-align: left;
+}
+
+.pet-cloths-banner {
+  background-color: #F4B6FF;
+  padding-bottom: 0;
+  padding: 50px 30px;
+  position: relative;
+  border-radius: 0 !important;
+  min-height: 250px !important;
+  height: 150px;
+  overflow: visible;
+}
+
+.pet-cloths-image {
+  position: absolute;
+  left: 75%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 230px;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  z-index: 1;
+}
+
+.pet-cloths-left-image {
+  position: absolute;
+  left: 0;
+  top: 70%;
+  transform: translateY(-50%);
+  width: auto;
+  height: 20px;
+  max-height: 60px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.pet-cloths-bottom-image {
+  position: absolute;
+  bottom: 0;
+  left: 40%;
+  transform: translateX(-50%);
+  width: auto;
+  height: 40px;
+  max-height: 50px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+/* Pet Cloths - Dark black circle */
+.pet-cloths-black-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #000000;
+  border-radius: 50%;
+  left: 50%;
+  top: 30%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+/* Pet Cloths - White circle rotated 45 degrees */
+.pet-cloths-white-circle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+  left: 47%;
+  top: 25%;
+  transform: translateX(-50%) rotate(45deg);
+  z-index: 4;
+}
+
+/* Pet Cloths - Inner card with petproduction7.svg */
+.pet-cloths-inner-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px;
+  height: 73px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.pet-cloths-inner-svg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Pet Cloths - Left design above dog */
+.pet-cloths-left-design {
+  position: absolute;
+  left: 20%;
+  top: 20%;
+  z-index: 3;
+}
+
+.pet-cloths-left-black-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #000000;
+  border-radius: 50%;
+  left: 80px;
+  top: 130px;
+  z-index: 3;
+}
+
+.pet-cloths-left-white-circle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+  left: 70px;
+  top: 120px;
+  z-index: 4;
+  transform: rotate(45deg);
+}
+
+.pet-cloths-left-inner-card {
+  position: absolute;
+  left: 25px;
+  top: -10px;
+  width: 60px;
+  height: 61px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.pet-cloths-left-inner-svg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Pet Cloths - Right design above dog (reversed) */
+.pet-cloths-right-design {
+  position: absolute;
+  right: 20%;
+  top: 20%;
+  z-index: 3;
+}
+
+.pet-cloths-right-black-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #000000;
+  border-radius: 50%;
+  right: calc(-10% - 70px);
+  top: -40px;
+  z-index: 3;
+}
+
+.pet-cloths-right-white-circle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+  right: -50px;
+  top: -25px;
+  z-index: 4;
+  transform: rotate(45deg);
+}
+
+.pet-cloths-right-inner-card {
+  position: absolute;
+  right: 25px;
+  top: -10px;
+  width: 60px;
+  height: 61px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.pet-cloths-right-inner-svg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scaleX(-1);
+}
+
+.pet-grooming-banner {
+  background-color: #B5F1FB;
+  padding-bottom: 0;
+  padding: 50px 30px;
+  position: relative;
+  border-radius: 0 !important;
+  min-height: 250px !important;
+  height: 150px;
+  overflow: hidden;
+}
+
+.pet-grooming-banner .banner-content {
+  align-self: flex-start;
+  text-align: left;
+  position: absolute;
+  left: 200px;
+  top: 50px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* Pet Grooming - Discount wrapper with image */
+.pet-grooming-discount-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+.pet-grooming-left-image {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  position: absolute;
+  left: -200px;
+  top: 50px;
+  z-index: 3;
+}
+
+.pet-grooming-bottom-image {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: auto;
+  height: 40px;
+  max-height: 50px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.pet-grooming-top-image {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: auto;
+  height: 40px;
+  max-height: 50px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+/* Pet Grooming - Dark pink circle */
+.pet-grooming-pink-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #e6206f;
+  border-radius: 50%;
+  left: 15%;
+  top: 37%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+/* Pet Grooming - Sky blue circle rotated 45 degrees */
+.pet-grooming-sky-circle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: #87CEEB;
+  border-radius: 50%;
+  left: 10%;
+  top: 35%;
+  transform: translateX(-50%) rotate(45deg);
+  z-index: 4;
+}
+
+/* Pet Grooming - Dog image above */
+.pet-grooming-dog-above {
+  position: absolute;
+  left: 50%;
+  top: 10%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: auto;
+  max-height: 60px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+/* Pet Grooming - Dog image below right side */
+.pet-grooming-dog-below {
+  position: absolute;
+  right: 10%;
+  bottom: 10%;
+  width: 80px;
+  height: auto;
+  max-height: 60px;
+  object-fit: contain;
+  z-index: 2;
+  transform: scaleX(-1);
+}
+
+/* Pet Grooming - Right design (reverse order circles) */
+.pet-grooming-right-design {
+  position: absolute;
+  right: 5%;
+  top: 5%;
+  z-index: 3;
+}
+
+.pet-grooming-right-sky-circle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: #87CEEB;
+  border-radius: 50%;
+  right: 10px;
+  top: 20px;
+  z-index: 4;
+  transform: rotate(45deg);
+}
+
+.pet-grooming-right-pink-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #e6206f;
+  border-radius: 50%;
+  right: -3px;
+  top: -3px;
+  z-index: 3;
+}
+
+
+
+/* Pet Grooming - Right side circles near dog */
+.pet-grooming-right-pink-circle-2 {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #e6206f;
+  border-radius: 50%;
+  right: 60%;
+  top: 80%;
+  transform: translateY(-50%);
+  z-index: 3;
+}
+
+.pet-grooming-right-sky-circle-2 {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: #87CEEB;
+  border-radius: 50%;
+  right: 57%;
+  top: 75%;
+  transform: translateY(-50%) rotate(45deg);
+  z-index: 4;
+}
+
+/* Pet Grooming - Background color for elements */
+.pet-grooming-banner .discount-text {
+  background-color: #B5F1FB;
+  padding: 5px 10px;
+  border-radius: 4px;
+  display: inline-block;
+  width: fit-content;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.pet-grooming-banner .product-name {
+  background-color: #B5F1FB;
+  padding: 5px 10px;
+  border-radius: 4px;
+  display: inline-block;
+  width: fit-content;
+  margin: 0;
+}
+
+.pet-grooming-banner .shop-now-button {
+  background-color: #ffffff;
+  border: 2px solid #000000;
+  width: fit-content;
+  margin-left: 12px;
+}
+
+.pet-grooming-banner .shop-now-button:hover {
+  background-color: #000000;
+  border: 2px solid #000000;
+}
+
+/* Pet Grooming - Inner card */
+.pet-grooming-inner-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 100px;
+  background-color: #B5F1FB;
+  border-radius: 8px;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.pet-accessories-banner {
+  background-color: #FFF0F5;
+}
+
+.pet-vertical-banner {
+  background-color: #FFC4DC;
+  grid-row: span 2;
+  min-height: 530px !important;
+  height: 350px;
+  border-radius: 0 !important;
+  padding: 50px 30px;
+  overflow: hidden;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.pet-vertical-banner .banner-content {
+  align-self: flex-start;
+  text-align: left;
+}
+
+.pet-treats-image {
+  position: absolute;
+  left: 50%;
+  top: 55%;
+  transform: translate(-50%, -50%);
+  width: auto;
+  height: 200px;
+  max-height: 250px;
+  object-fit: contain;
+  z-index: 1;
+  margin-top: 20px;
+}
+
+.pet-treats-image-right-pink-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #e6206f;
+  border-radius: 50%;
+  left: 80%;
+  top: 90%;
+  z-index: 3;
+  transform: translateY(-50%);
+}
+
+.pet-treats-image-right-sky-circle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: #87CEEB;
+  border-radius: 50%;
+  left: 77%;
+  top: 87%;
+  z-index: 4;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.pet-treats-left-image {
+  position: absolute;
+  left: 15%;
+  bottom: 60px;
+  width: auto;
+  height: 60px;
+  max-height: 80px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.pet-treats-middle-pink-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #e6206f;
+  border-radius: 50%;
+  right: 50%;
+  top: 30%;
+  z-index: 3;
+  transform: translateY(-50%);
+}
+
+.pet-treats-left-pink-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #e6206f;
+  border-radius: 50%;
+  left: 8%;
+  top: 40%;
+  z-index: 2;
+  transform: translateY(-40%);
+}
+
+.pet-treats-left-sky-circle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: #87CEEB;
+  border-radius: 50%;
+  left: 5%;
+  top: 35%;
+  z-index: 4;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.pet-treats-middle-sky-circle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: #87CEEB;
+  border-radius: 50%;
+  right: 57%;
+  top: 27%;
+  margin-top:6px;
+  z-index: 4;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.pet-treats-right-pink-circle {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #e6206f;
+  border-radius: 50%;
+  right: 15%;
+  top: 8%;
+  z-index: 3;
+  transform: translateY(-50%);
+}
+
+.pet-treats-right-sky-circle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: #87CEEB;
+  border-radius: 50%;
+  right: 25%;
+  top: 4%;
+  z-index: 4;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.pet-treats-right-image {
+  position: absolute;
+  right: 15%;
+  top: 15%;
+  width: auto;
+  height: 60px;
+  max-height: 80px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.banner-content {
+  width: 100%;
+  z-index: 2;
+  position: relative;
+}
+.banner-groming {
+  width:100%;
+  margin-bottom: 500px;
+}
+
+.discount-text {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #FF8C42;
+  display: block;
+  margin-bottom: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.discount-pink {
+  color: #FF69B4;
+}
+
+.product-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 15px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.shop-now-button {
+  background-color: #FFFFFF;
+  color: #000000;
+  border: 2px solid #000000;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.shop-now-button:hover {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+/* Pet Shops Section */
+.pet-shops-section {
+  width: 100%;
+  background: #FFFFFF;
+  padding: 50px 0;
+  margin-top: 0;
+}
+
+.pet-shops-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 5%;
+}
+
+.pet-shops-content {
+  display: flex;
+  align-items: stretch;
+  position: relative;
+  min-height: 350px;
+}
+
+.pet-shops-text {
+  flex: 2;
+  background-color: #F5F5DC;
+  padding: 50px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.pet-shops-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  margin: 0 0 40px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.pet-shops-description {
+  font-size: 1.1rem;
+  color: #000000;
+  line-height: 1.8;
+  text-align: center;
+  margin: 0 0 50px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.pet-shops-button {
+  background-color: #FF8C42;
+  color: #FFFFFF;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  transition: background-color 0.3s ease;
+  align-self: center;
+  margin-top: 20px;
+}
+
+.pet-shops-button:hover {
+  background-color: #e67a35;
+}
+
+.pet-shops-image-wrapper {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  margin-left: -5%;
+  clip-path: polygon(30% 0, 100% 0, 100% 100%, 10% 100%);
+}
+.pet-shops-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 350px;
+}
+
+.hero-section {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #E3F2FD 0%, #FFFFFF 100%);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 0 5%;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 600px;
+  padding-right: 40px;
+  margin-top: 180px;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 40px 0;
+  line-height: 1.2;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  padding-left: 2px;
+}
+
+.petal-icon {
+  width: 70px;
+  height: 70px;
+  display: inline-block;
+  vertical-align: middle;
+  object-fit: contain;
+  margin-bottom: 120px;
+  margin-right: 0px;
+  margin-left: 2px;
+}
+
+.hero-title .highlight {
+  color: #FF8C42;
+  display: block;
+  font-size: 4.5rem;
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 0;
+}
+.highlight{
+  padding-left: 70px;
+  margin-top: 50px;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: #000000;
+  line-height: 1.6;
+  margin: 0;
+  margin-top: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  padding-left: 74px;
+}
+
+.paw-prints-section {
+  position: relative;
+  width: 100%;
+  height: 150px;
+  margin-top: 30px;
+  padding-left: 74px;
+  padding-right: 20px;
+}
+
+.paw-print-large {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  top: 20px;
+  right: 35px;
+  object-fit: contain;
+  opacity: 0.7;
+}
+
+.paw-print-small-1 {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  top: 130px;
+  right: 150px;
+  bottom:30px;
+  object-fit: contain;
+  opacity: 0.7;
+}
+
+.paw-print-small-2 {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  top: 150px;
+  right: 60px;
+  object-fit: contain;
+  opacity: 0.7;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.dog-image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+  margin-top: 100px;
+}
+
+.dog-header-icon {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  left: 25%;
+  top: 25%;
+  z-index: 3;
+  transform: translateY(-50%) rotate(-15deg);
+}
+
+.dog-neck-icon {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  right: 30%;
+  top: 45%;
+  z-index: 3;
+  transform: translateY(-50%);
+}
+
+.dog-hip-icon {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  right: 25%;
+  top: 68%;
+  z-index: 3;
+  transform: translateY(-50%);
+}
+
+.dog-left-leg-icon {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  left: 25%;
+  top: 78%;
+  z-index: 3;
+  transform: translateY(-50%);
+}
+
+
+
+.paw-print {
+  position: absolute;
+  opacity: 0.6;
+}
+
+.paw-1 {
+  width: 80px;
+  height: 80px;
+  bottom: 15%;
+  right: 10%;
+}
+
+.paw-2 {
+  width: 50px;
+  height: 50px;
+  bottom: 20%;
+  left: 8%;
+}
+
+.paw-3 {
+  width: 50px;
+  height: 50px;
+  bottom: 15%;
+  left: 12%;
+}
+
+.paw-4 {
+  width: 40px;
+  height: 40px;
+  top: 15%;
+  right: 12%;
+}
+
+.decorative-shape {
+  position: absolute;
+  opacity: 0.6;
+}
+
+.shape-1 {
+  width: 40px;
+  height: 40px;
+  top: 8%;
+  left: 5%;
+}
+
+.shape-2 {
+  width: 35px;
+  height: 35px;
+  top: 12%;
+  right: 15%;
+}
+
+.shape-3 {
+  width: 30px;
+  height: 30px;
+  top: 50%;
+  right: 20%;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .pet-breeds-section {
+    padding: 60px 4%;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  
+  .pet-breeds-title {
+    font-size: 2rem;
+  }
+  
+  .pet-breeds-cards {
+    gap: 20px;
+  }
+  
+  .pet-breed-image-wrapper {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .pet-breed-button {
+    padding: 10px 25px;
+    font-size: 0.9rem;
+    min-width: 120px;
+  }
+  
+  .pet-genie-section {
+    padding: 60px 4%;
+    padding-top: 0;
+  }
+  
+  .pet-genie-title {
+    font-size: 2rem;
+  }
+  
+  .pet-genie-cards {
+    gap: 20px;
+  }
+  
+  .pet-genie-card {
+    min-width: 220px;
+    max-width: 250px;
+    padding: 25px 20px;
+  }
+  
+  .pet-products-section {
+    padding: 60px 4%;
+    padding-top: 0;
+  }
+  
+  .pet-products-title {
+    font-size: 2rem;
+  }
+  
+  .pet-products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    gap: 20px;
+  }
+  
+  .pet-product-banner {
+    min-height: 170px;
+    padding: 25px 20px;
+  }
+  
+  .pet-food-banner {
+    min-height: 120px !important;
+    height: 120px !important;
+    border-radius: 0 !important;
+  }
+  
+  .pet-food-image {
+    width: 280px;
+    height: 100%;
+    max-height: 100%;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    object-fit: cover;
+    object-position: right;
+  }
+  
+  .pet-toys-image {
+    width: 280px;
+    height: auto;
+    max-height: 100%;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    object-fit: contain;
+    object-position: right;
+  }
+  
+  .pet-cloths-image {
+    width: 280px;
+    height: auto;
+    max-height: 100%;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    object-fit: contain;
+    object-position: right;
+  }
+  
+  .pet-cloths-left-image {
+    height: 50px;
+    max-height: 50px;
+  }
+  
+  .pet-cloths-bottom-image {
+    height: 50px;
+    max-height: 50px;
+  }
+  
+  .pet-cloths-black-circle {
+    width: 16px;
+    height: 16px;
+    top: 25%;
+  }
+  
+  .pet-cloths-white-circle {
+    width: 9px;
+    height: 9px;
+    top: 20%;
+    left: 46%;
+  }
+  
+  .pet-cloths-inner-card {
+    width: 60px;
+    height: 61px;
+  }
+  
+  .pet-cloths-left-design {
+    left: 15%;
+    top: 15%;
+  }
+  
+  .pet-cloths-left-inner-card {
+    width: 50px;
+    height: 51px;
+    left: 20px;
+  }
+  
+  .pet-cloths-right-design {
+    right: 15%;
+    top: 15%;
+  }
+  
+  .pet-cloths-right-inner-card {
+    width: 50px;
+    height: 51px;
+    right: 20px;
+  }
+  
+  .pet-toys-bottom-image {
+    height: 50px;
+    max-height: 50px;
+  }
+  
+  .pet-toys-middle-pink-circle {
+    width: 16px;
+    height: 16px;
+    bottom: 45px;
+    right: 8%;
+  }
+  
+  .pet-toys-middle-sky-circle {
+    width: 9px;
+    height: 9px;
+    bottom: 52px;
+    right: 10%;
+  }
+  
+  .pet-toys-left-image {
+    height: 50px;
+    max-height: 50px;
+  }
+  
+  .pet-toys-pink-circle {
+    width: 16px;
+    height: 16px;
+    left: 15%;
+    top: 18%;
+  }
+  
+  .pet-toys-white-circle {
+    width: 9px;
+    height: 9px;
+    left: 13%;
+    top: 13%;
+  }
+  
+  .pet-toys-right-sky-circle {
+    width: 9px;
+    height: 9px;
+    right: 12%;
+    top: 18%;
+  }
+  
+  .pet-toys-right-pink-circle {
+    width: 16px;
+    height: 16px;
+    right: 10%;
+    top: 13%;
+  }
+  
+  .pet-food-bottom-image {
+    height: 50px;
+    max-height: 50px;
+  }
+  
+  .pet-food-bottom-orange-circle {
+    width: 16px;
+    height: 16px;
+    bottom: 30px;
+    left: 70% !important;
+    transform: none !important;
+  }
+  
+  .pet-food-bottom-white-circle {
+    width: 9px;
+    height: 9px;
+    bottom: 52px;
+    left: 20% !important;
+    transform: rotate(45deg) !important;
+  }
+  
+  .pet-food-left-image {
+    height: 50px;
+    max-height: 50px;
+  }
+  
+  .pet-food-ear-circle {
+    width: 18px;
+    height: 18px;
+    left: 90px;
+    top: 12%;
+  }
+  
+  .pet-food-white-circle {
+    width: 12px;
+    height: 12px;
+    left: 75px;
+    top: 8%;
+  }
+  
+  .pet-vertical-banner {
+    grid-row: span 1;
+    min-height: 150px !important;
+    height: 150px;
+  }
+  
+  .pet-treats-image {
+    height: 120px;
+    max-height: 120px;
+  }
+  
+  .pet-treats-image-right-pink-circle {
+    width: 16px;
+    height: 16px;
+    left: 58%;
+    top: 68%;
+  }
+  
+  .pet-treats-image-right-sky-circle {
+    width: 9px;
+    height: 9px;
+    left: 56%;
+    top: 65%;
+  }
+  
+  .pet-treats-left-image {
+    height: 50px;
+    max-height: 50px;
+  }
+  
+  .pet-treats-right-image {
+    height: 50px;
+    max-height: 50px;
+  }
+  
+  .pet-treats-right-pink-circle {
+    width: 16px;
+    height: 16px;
+    right: 12%;
+    top: 6%;
+  }
+  
+  .pet-treats-right-sky-circle {
+    width: 9px;
+    height: 9px;
+    right: 14%;
+    top: 2%;
+  }
+  
+  .pet-treats-middle-pink-circle {
+    width: 16px;
+    height: 16px;
+    right: 22%;
+    top: 18%;
+  }
+  
+  .pet-treats-middle-sky-circle {
+    width: 9px;
+    height: 9px;
+    right: 24%;
+    top: 13%;
+  }
+  
+  .pet-treats-left-pink-circle {
+    width: 16px;
+    height: 16px;
+    left: 15%;
+    top: 18%;
+  }
+  
+  .pet-treats-left-sky-circle {
+    width: 9px;
+    height: 9px;
+    left: 13%;
+    top: 13%;
+  }
+  
+  .hero-title {
+    font-size: 3rem;
+  }
+  
+  .hero-title .highlight {
+    font-size: 3.5rem;
+  }
+  
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .hero-text {
+    max-width: 100%;
+    padding-right: 0;
+    margin-bottom: 40px;
+  }
+  
+  .hero-description {
+    padding-left: 0;
+    text-align: center;
+  }
+  
+  .paw-prints-section {
+    padding-left: 0;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .paw-print-large {
+    width: 60px;
+    height: 60px;
+    position: relative;
+    top: auto;
+    right: auto;
+  }
+  
+  .paw-print-small-1,
+  .paw-print-small-2 {
+    width: 40px;
+    height: 40px;
+    position: relative;
+    top: auto;
+    right: auto;
+  }
+  
+  .dog-image {
+    max-width: 500px;
+  }
+  
+  .dog-header-icon {
+    width: 45px;
+    height: 45px;
+    left: 22%;
+    top: 22%;
+  }
+  
+  .dog-neck-icon {
+    width: 50px;
+    height: 50px;
+    right: 30%;
+    top: 40%;
+  }
+  
+  .dog-hip-icon {
+    width: 45px;
+    height: 45px;
+    right: 20%;
+    top: 65%;
+  }
+  
+  .dog-left-leg-icon {
+    width: 45px;
+    height: 45px;
+    left: 18%;
+    top: 75%;
+  }
+}
+
+@media (max-width: 768px) {
+  .pet-breeds-section {
+    padding: 50px 4%;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  
+  .pet-breeds-title {
+    font-size: 1.8rem;
+  }
+  
+  .pet-breeds-description {
+    font-size: 0.9rem;
+    margin-bottom: 40px;
+  }
+  
+  .pet-breeds-cards {
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .pet-breed-image-wrapper {
+    width: 130px;
+    height: 130px;
+  }
+  
+  .pet-breed-button {
+    padding: 10px 20px;
+    font-size: 0.85rem;
+    min-width: 110px;
+  }
+  
+  .pet-genie-section {
+    padding: 50px 4%;
+    padding-top: 0;
+  }
+  
+  .pet-genie-title {
+    font-size: 1.8rem;
+  }
+  
+  .pet-genie-description {
+    font-size: 0.9rem;
+    margin-bottom: 40px;
+  }
+  
+  .pet-genie-cards {
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .pet-genie-card {
+    min-width: 200px;
+    max-width: 230px;
+    padding: 25px 20px;
+  }
+  
+  .pet-genie-card-title {
+    font-size: 1.3rem;
+  }
+  
+  .pet-genie-card-subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .pet-products-section {
+    padding: 50px 4%;
+    padding-top: 0;
+  }
+  
+  .pet-products-title {
+    font-size: 1.8rem;
+  }
+  
+  .pet-products-description {
+    font-size: 0.9rem;
+    margin-bottom: 40px;
+  }
+  
+  .pet-products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    gap: 20px;
+  }
+  
+  .pet-product-banner {
+    min-height: 150px;
+    padding: 20px 18px;
+  }
+  
+  .pet-food-banner {
+    min-height: 100px !important;
+    height: 100px !important;
+    border-radius: 0 !important;
+  }
+  
+  .pet-food-image {
+    width: 250px;
+    height: 100%;
+    max-height: 100%;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    object-fit: cover;
+    object-position: right;
+  }
+  
+  .pet-toys-image {
+    width: 250px;
+    height: auto;
+    max-height: 100%;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    object-fit: contain;
+    object-position: right;
+  }
+  
+  .pet-cloths-image {
+    width: 250px;
+    height: auto;
+    max-height: 100%;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    object-fit: contain;
+    object-position: right;
+  }
+  
+  .pet-cloths-left-image {
+    height: 45px;
+    max-height: 45px;
+  }
+  
+  .pet-cloths-bottom-image {
+    height: 45px;
+    max-height: 45px;
+  }
+  
+  .pet-cloths-black-circle {
+    width: 14px;
+    height: 14px;
+    top: 22%;
+  }
+  
+  .pet-cloths-white-circle {
+    width: 8px;
+    height: 8px;
+    top: 18%;
+    left: 45.5%;
+  }
+  
+  .pet-cloths-inner-card {
+    width: 50px;
+    height: 51px;
+  }
+  
+  .pet-cloths-left-design {
+    left: 12%;
+    top: 12%;
+  }
+  
+  .pet-cloths-left-black-circle {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .pet-cloths-left-white-circle {
+    width: 8px;
+    height: 8px;
+  }
+  
+  .pet-cloths-left-inner-card {
+    width: 45px;
+    height: 46px;
+    left: 18px;
+  }
+  
+  .pet-cloths-right-design {
+    right: 12%;
+    top: 12%;
+  }
+  
+  .pet-cloths-right-black-circle {
+    width: 14px;
+    height: 14px;
+    right: -7px;
+  }
+  
+  .pet-cloths-right-white-circle {
+    width: 8px;
+    height: 8px;
+  }
+  
+  .pet-cloths-right-inner-card {
+    width: 45px;
+    height: 46px;
+    right: 18px;
+  }
+  
+  .pet-toys-bottom-image {
+    height: 45px;
+    max-height: 45px;
+  }
+  
+  .pet-toys-middle-pink-circle {
+    width: 14px;
+    height: 14px;
+    bottom: 40px;
+    right: 7%;
+  }
+  
+  .pet-toys-middle-sky-circle {
+    width: 8px;
+    height: 8px;
+    bottom: 46px;
+    right: 9%;
+  }
+  
+  .pet-toys-left-image {
+    height: 45px;
+    max-height: 45px;
+  }
+  
+  .pet-toys-pink-circle {
+    width: 14px;
+    height: 14px;
+    left: 12%;
+    top: 16%;
+  }
+  
+  .pet-toys-white-circle {
+    width: 8px;
+    height: 8px;
+    left: 10%;
+    top: 11%;
+  }
+  
+  .pet-toys-right-sky-circle {
+    width: 8px;
+    height: 8px;
+    right: 10%;
+    top: 16%;
+  }
+  
+  .pet-toys-right-pink-circle {
+    width: 14px;
+    height: 14px;
+    right: 8%;
+    top: 11%;
+  }
+  
+  .pet-food-bottom-image {
+    height: 45px;
+    max-height: 45px;
+  }
+  
+  .pet-food-bottom-orange-circle {
+    width: 14px;
+    height: 14px;
+    bottom: 40px;
+  }
+  
+  .pet-food-bottom-white-circle {
+    width: 8px;
+    height: 8px;
+    bottom: 46px;
+    left: 37.5%;
+  }
+  
+  .pet-food-left-image {
+    height: 45px;
+    max-height: 45px;
+  }
+  
+  .pet-food-ear-circle {
+    width: 16px;
+    height: 16px;
+    left: 80px;
+    top: 10%;
+  }
+  
+  .pet-food-white-circle {
+    width: 11px;
+    height: 11px;
+    left: 67px;
+    top: 6%;
+  }
+  
+  .pet-vertical-banner {
+    grid-row: span 1;
+    min-height: 130px !important;
+    height: 130px;
+  }
+  
+  .pet-treats-image {
+    height: 100px;
+    max-height: 100px;
+  }
+  
+  .pet-treats-image-right-pink-circle {
+    width: 14px;
+    height: 14px;
+    left: 56%;
+    top: 66%;
+  }
+  
+  .pet-treats-image-right-sky-circle {
+    width: 8px;
+    height: 8px;
+    left: 54%;
+    top: 63%;
+  }
+  
+  .pet-treats-left-image {
+    height: 45px;
+    max-height: 45px;
+  }
+  
+  .pet-treats-right-image {
+    height: 45px;
+    max-height: 45px;
+  }
+  
+  .pet-treats-right-pink-circle {
+    width: 14px;
+    height: 14px;
+    right: 10%;
+    top: 5%;
+  }
+  
+  .pet-treats-right-sky-circle {
+    width: 8px;
+    height: 8px;
+    right: 12%;
+    top: 1%;
+  }
+  
+  .pet-treats-middle-pink-circle {
+    width: 14px;
+    height: 14px;
+    right: 20%;
+    top: 16%;
+  }
+  
+  .pet-treats-middle-sky-circle {
+    width: 8px;
+    height: 8px;
+    right: 22%;
+    top: 11%;
+  }
+  
+  .pet-treats-left-pink-circle {
+    width: 14px;
+    height: 14px;
+    left: 12%;
+    top: 16%;
+  }
+  
+  .pet-treats-left-sky-circle {
+    width: 8px;
+    height: 8px;
+    left: 10%;
+    top: 11%;
+  }
+  
+  .discount-text {
+    font-size: 1rem;
+  }
+  
+  .product-name {
+    font-size: 1.3rem;
+  }
+  
+  .shop-now-button {
+    padding: 7px 18px;
+    font-size: 0.8rem;
+  }
+  
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-title .highlight {
+    font-size: 3rem;
+  }
+  
+  .hero-description {
+    font-size: 1rem;
+  }
+  
+  .paw-prints-section {
+    height: 100px;
+  }
+  
+  .paw-print-large {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .paw-print-small-1,
+  .paw-print-small-2 {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .dog-image {
+    max-width: 400px;
+  }
+  
+  .dog-header-icon {
+    width: 40px;
+    height: 40px;
+    left: 20%;
+    top: 20%;
+  }
+  
+  .dog-neck-icon {
+    width: 45px;
+    height: 45px;
+    right: 25%;
+    top: 38%;
+  }
+  
+  .dog-hip-icon {
+    width: 40px;
+    height: 40px;
+    right: 18%;
+    top: 63%;
+  }
+  
+  .dog-left-leg-icon {
+    width: 40px;
+    height: 40px;
+    left: 15%;
+    top: 73%;
+  }
+  
+  .paw-print,
+  .decorative-shape {
+    opacity: 0.4;
+  }
+}
+
+@media (max-width: 480px) {
+  .pet-breeds-section {
+    padding: 40px 3%;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  
+  .pet-breeds-title {
+    font-size: 1.5rem;
+  }
+  
+  .pet-breeds-description {
+    font-size: 0.85rem;
+    margin-bottom: 30px;
+  }
+  
+  .pet-breeds-cards {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  
+  .pet-breed-image-wrapper {
+    width: 110px;
+    height: 110px;
+  }
+  
+  .pet-breed-button {
+    padding: 8px 18px;
+    font-size: 0.8rem;
+    min-width: 100px;
+  }
+  
+  .view-all-link {
+    font-size: 0.9rem;
+  }
+  
+  .pet-genie-section {
+    padding: 40px 3%;
+    padding-top: 0;
+  }
+  
+  .pet-genie-title {
+    font-size: 1.5rem;
+  }
+  
+  .pet-genie-description {
+    font-size: 0.85rem;
+    margin-bottom: 30px;
+  }
+  
+  .pet-genie-cards {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  
+  .pet-genie-card {
+    min-width: 100%;
+    max-width: 100%;
+    padding: 20px 18px;
+  }
+  
+  .pet-genie-card-title {
+    font-size: 1.2rem;
+  }
+  
+  .pet-genie-card-subtitle {
+    font-size: 0.85rem;
+  }
+  
+  .heart-icon {
+    width: 20px;
+    height: 20px;
+    top: 15px;
+    right: 15px;
+  }
+  
+  .pet-products-section {
+    padding: 40px 3%;
+    padding-top: 0;
+  }
+  
+  .pet-products-title {
+    font-size: 1.5rem;
+  }
+  
+  .pet-products-description {
+    font-size: 0.85rem;
+    margin-bottom: 30px;
+  }
+  
+  .pet-products-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 15px;
+  }
+  
+  .pet-product-banner {
+    height: 100px;
+    padding: 20px 18px;
+  }
+  
+  .pet-food-banner {
+    height: 80px !important;
+    min-height: 80px !important;
+    border-radius: 0 !important;
+  }
+  
+  .pet-food-image {
+    width: 200px;
+    height: 100%;
+    max-height: 100%;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    object-fit: cover;
+    object-position: left;
+  }
+  
+  .pet-toys-image {
+    width: 200px;
+    height: auto;
+    max-height: 100%;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    object-fit: contain;
+    object-position: right;
+  }
+  
+  .pet-cloths-image {
+    width: 200px;
+    height: auto;
+    max-height: 100%;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    object-fit: contain;
+    object-position: right;
+  }
+  
+  .pet-cloths-left-image {
+    height: 35px;
+    max-height: 35px;
+  }
+  
+  .pet-cloths-bottom-image {
+    height: 35px;
+    max-height: 35px;
+  }
+  
+  .pet-cloths-black-circle {
+    width: 12px;
+    height: 12px;
+    top: 20%;
+  }
+  
+  .pet-cloths-white-circle {
+    width: 7px;
+    height: 7px;
+    top: 16%;
+    left: 45%;
+  }
+  
+  .pet-cloths-inner-card {
+    width: 40px;
+    height: 41px;
+  }
+  
+  .pet-cloths-left-design {
+    left: 10%;
+    top: 10%;
+  }
+  
+  .pet-cloths-left-black-circle {
+    width: 12px;
+    height: 12px;
+  }
+  
+  .pet-cloths-left-white-circle {
+    width: 7px;
+    height: 7px;
+  }
+  
+  .pet-cloths-left-inner-card {
+    width: 35px;
+    height: 36px;
+    left: 15px;
+  }
+  
+  .pet-cloths-right-design {
+    right: 10%;
+    top: 10%;
+  }
+  
+  .pet-cloths-right-black-circle {
+    width: 12px;
+    height: 12px;
+    right: -6px;
+  }
+  
+  .pet-cloths-right-white-circle {
+    width: 7px;
+    height: 7px;
+  }
+  
+  .pet-cloths-right-inner-card {
+    width: 35px;
+    height: 36px;
+    right: 15px;
+  }
+  
+  .pet-toys-bottom-image {
+    height: 35px;
+    max-height: 35px;
+  }
+  
+  .pet-toys-middle-pink-circle {
+    width: 12px;
+    height: 12px;
+    bottom: 32px;
+    right: 6%;
+  }
+  
+  .pet-toys-middle-sky-circle {
+    width: 7px;
+    height: 7px;
+    bottom: 37px;
+    right: 8%;
+  }
+  
+  .pet-toys-left-image {
+    height: 35px;
+    max-height: 35px;
+  }
+  
+  .pet-toys-pink-circle {
+    width: 12px;
+    height: 12px;
+    left: 10%;
+    top: 14%;
+  }
+  
+  .pet-toys-white-circle {
+    width: 7px;
+    height: 7px;
+    left: 8%;
+    top: 9%;
+  }
+  
+  .pet-toys-right-sky-circle {
+    width: 7px;
+    height: 7px;
+    right: 8%;
+    top: 14%;
+  }
+  
+  .pet-toys-right-pink-circle {
+    width: 12px;
+    height: 12px;
+    right: 6%;
+    top: 9%;
+  }
+  
+  .pet-food-bottom-image {
+    height: 35px;
+    max-height: 35px;
+  }
+  
+  .pet-food-bottom-orange-circle {
+    width: 12px;
+    height: 12px;
+    bottom: 32px;
+  }
+  
+  .pet-food-bottom-white-circle {
+    width: 7px;
+    height: 7px;
+    bottom: 37px;
+    left: 37.5%;
+  }
+  
+  .pet-food-left-image {
+    height: 35px;
+    max-height: 35px;
+  }
+  
+  .pet-food-ear-circle {
+    width: 14px;
+    height: 14px;
+    left: 70px;
+    top: 8%;
+  }
+  
+  .pet-food-white-circle {
+    width: 10px;
+    height: 10px;
+    left: 58px;
+    top: 5%;
+  }
+  
+  .pet-vertical-banner {
+    grid-row: span 1;
+    min-height: 90px !important;
+    height: 90px;
+  }
+  
+  .pet-treats-image {
+    height: 70px;
+    max-height: 70px;
+  }
+  
+  .pet-treats-image-right-pink-circle {
+    width: 12px;
+    height: 12px;
+    left: 54%;
+    top: 64%;
+  }
+  
+  .pet-treats-image-right-sky-circle {
+    width: 7px;
+    height: 7px;
+    left: 52%;
+    top: 61%;
+  }
+  
+  .pet-treats-left-image {
+    height: 35px;
+    max-height: 35px;
+  }
+  
+  .pet-treats-right-image {
+    height: 35px;
+    max-height: 35px;
+  }
+  
+  .pet-treats-right-pink-circle {
+    width: 12px;
+    height: 12px;
+    right: 8%;
+    top: 4%;
+  }
+  
+  .pet-treats-right-sky-circle {
+    width: 7px;
+    height: 7px;
+    right: 10%;
+    top: 0%;
+  }
+  
+  .pet-treats-middle-pink-circle {
+    width: 12px;
+    height: 12px;
+    right: 18%;
+    top: 14%;
+  }
+  
+  .pet-treats-middle-sky-circle {
+    width: 7px;
+    height: 7px;
+    right: 20%;
+    top: 9%;
+  }
+  
+  .pet-treats-left-pink-circle {
+    width: 12px;
+    height: 12px;
+    left: 10%;
+    top: 14%;
+  }
+  
+  .pet-treats-left-sky-circle {
+    width: 7px;
+    height: 7px;
+    left: 8%;
+    top: 9%;
+  }
+  
+  .discount-text {
+    font-size: 0.9rem;
+  }
+  
+  .product-name {
+    font-size: 1.2rem;
+  }
+  
+  .shop-now-button {
+    padding: 6px 15px;
+    font-size: 0.75rem;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .hero-title .highlight {
+    font-size: 2.5rem;
+  }
+  
+  .hero-section {
+    padding: 0 3%;
+  }
+  
+  .paw-prints-section {
+    height: 80px;
+  }
+  
+  .paw-print-large {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .paw-print-small-1,
+  .paw-print-small-2 {
+    width: 30px;
+    height: 30px;
+  }
+  
+  .dog-header-icon {
+    width: 35px;
+    height: 35px;
+    left: 18%;
+    top: 18%;
+  }
+  
+  .dog-neck-icon {
+    width: 40px;
+    height: 40px;
+    right: 20%;
+    top: 35%;
+  }
+  
+  .dog-hip-icon {
+    width: 35px;
+    height: 35px;
+    right: 15%;
+    top: 60%;
+  }
+  
+  .dog-left-leg-icon {
+    width: 35px;
+    height: 35px;
+    left: 12%;
+    top: 70%;
+  }
+}
+
